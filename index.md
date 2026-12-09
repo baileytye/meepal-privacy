@@ -1,8 +1,8 @@
-# Meepal Nook Privacy Policy
+# Pocket Meepal Privacy Policy
 
 Last updated: 8 December 2026
 
-Meepal Nook ("the app", "we") is a board game companion app for Android. This policy explains what data the app handles. The app has no ads and does not use your advertising ID. No account is needed to use it.
+Pocket Meepal ("the app", "we") is a board game companion app for Android. This policy explains what data the app handles. The app has no ads and does not use your advertising ID. No account is needed to use it.
 
 ## Data stored on your device
 
@@ -30,7 +30,7 @@ If you choose to connect BoardGameGeek (BGG):
 - You sign in on BGG's own login page, shown inside the app. The app never sees or stores your password.
 - After sign-in, the app keeps your BGG session cookies on your device so it can talk to BGG for you.
 - The app sends requests to BGG to import your collection and plays, and, when you edit, add or remove items, or log plays, to send those changes to your BGG account. It also downloads BGG's public game list for search.
-- What BGG does with that data is governed by [BGG's privacy policy](https://boardgamegeek.com/privacy). Meepal Nook is not affiliated with or endorsed by BoardGameGeek.
+- What BGG does with that data is governed by [BGG's privacy policy](https://boardgamegeek.com/privacy). Pocket Meepal is not affiliated with or endorsed by BoardGameGeek.
 
 You can sign out of BGG in the app at any time, which removes the stored session.
 
@@ -59,7 +59,7 @@ We do not sell your data and we do not share it with anyone, except the services
 
 ## Children
 
-Meepal Nook is not directed at children under 13 and we do not knowingly collect their personal information.
+Pocket Meepal is not directed at children under 13 and we do not knowingly collect their personal information.
 
 ## Your choices
 
