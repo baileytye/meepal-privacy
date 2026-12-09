@@ -51,7 +51,6 @@ On supported devices, the app can use Google's on-device model (Gemini Nano thro
 - **Internet and network state**: BGG features, backup, downloads, app configuration, usage and crash reports.
 - **Notifications**: downloads, timers and live play reminders.
 - **Vibration**: timer and dice feedback.
-- **Foreground service**: showing long downloads.
 - **Bluetooth, nearby devices, Wi-Fi, local network, and location on older Android versions**: finding nearby phones to share plays. The app does not record or send your location.
 
 ## Sharing and selling
