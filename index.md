@@ -13,6 +13,7 @@ The data you enter is stored on your device: plays, players, groups, scores, not
 A backup holds your player groups and their members, game tools and score cards, custom stats, goals, per-game preferences and app settings, plus when it was made, the app version and your device model. Plays, the live play, your game collection and your BGG sign-in are not included.
 
 - **Google Drive**: if you connect Google Drive, backups are saved in the app's private folder in your own Drive. The app can only access that folder, not your other files. We cannot see these backups. They are made when you ask, about once a day and after changes; the newest three are kept. You can delete them or disconnect in Settings. The app's use of Google Drive data follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements.
+- **iCloud (iPhone)**: if you turn on the iCloud backup, backups are saved in the app's private area of your own iCloud (CloudKit private database). Only you, signed in to your Apple account, and this app can read them. We cannot see these backups. They are made when you ask, about once a day and after changes; the newest three are kept. You can delete them or disconnect in Settings.
 - **Cloud sync (invite only)**: invited users can sign in with Google to back up and sync the same data across devices. It is stored in Google Cloud Firestore under your account. Sign-in uses Firebase Authentication, which stores your email address, name and an account identifier.
 
 ## Deleting your account and cloud data
@@ -21,7 +22,7 @@ In the app, open Settings, Account, and choose to delete your account. This remo
 
 ## Sharing plays with people nearby (optional)
 
-You can send plays to another phone nearby or as a file. This goes directly between devices when you start it, and includes the plays you choose with their player names, scores and notes. We do not receive it.
+You can send plays to another phone nearby or as a file. This goes directly between devices when you start it, and includes the plays you choose with their player names, scores and notes, plus the saved score cards of those games. We do not receive it. The same goes for the setup of a custom stat you choose to share (its filters, with game names and BGG ids; never your name, BGG account, saved groups, places or other people’s names unless the stat is about them).
 
 ## BoardGameGeek (optional)
 
