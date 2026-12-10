@@ -1,6 +1,6 @@
 # Pocket Meepal Privacy Policy
 
-Last updated: 8 December 2026
+Last updated: 9 December 2026
 
 Pocket Meepal ("the app", "we") is a board game companion app for Android. This policy explains what data the app handles. The app has no ads and does not use your advertising ID. No account is needed to use it.
 
