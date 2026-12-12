@@ -1,6 +1,6 @@
 # Pocket Meepal Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 11 December 2026
 
 Pocket Meepal ("the app", "we") is a board game companion app for Android. This policy explains what data the app handles. The app has no ads and does not use your advertising ID. No account is needed to use it.
 
@@ -35,6 +35,12 @@ If you choose to connect BoardGameGeek (BGG):
 
 You can sign out of BGG in the app at any time, which removes the stored session.
 
+## Game details
+
+To show a game's description, ratings, player counts and similar details, the app asks our server (running on Google Cloud) for them. The request contains the BoardGameGeek ids of those games, not your name, BoardGameGeek account or anything you entered. Our server gets the details from BoardGameGeek and keeps a temporary copy for everyone. As with any internet request, Google's servers see your IP address. You do not need an account or a BoardGameGeek sign-in for this.
+
+To keep others from misusing the server, the app uses Firebase App Check, which asks Google Play Integrity (on Android) or Apple App Attest (on iPhone) to confirm that the request comes from a genuine copy of the app. Google and Apple receive technical information about the app and device for this check.
+
 ## Usage, crash and performance data
 
 The app uses Google Firebase (Analytics, Crashlytics and Performance Monitoring) to understand which features are used and to find crashes and slow screens. This sends Google technical data such as device model, Android version, app version, screens and actions used, approximate region derived from your IP address, crash stack traces, performance timings and an app installation identifier. It does not include your plays, notes or other content you enter. See [Google's Firebase privacy information](https://firebase.google.com/support/privacy).
@@ -49,14 +55,14 @@ On supported devices, the app can use Google's on-device model (Gemini Nano thro
 
 ## Permissions
 
-- **Internet and network state**: BGG features, backup, downloads, app configuration, usage and crash reports.
+- **Internet and network state**: BGG features, game details, backup, downloads, app configuration, usage and crash reports.
 - **Notifications**: downloads, timers and live play reminders.
 - **Vibration**: timer and dice feedback.
 - **Bluetooth, nearby devices, Wi-Fi, local network, and location on older Android versions**: finding nearby phones to share plays. The app does not record or send your location.
 
 ## Sharing and selling
 
-We do not sell your data and we do not share it with anyone, except the services described above (BoardGameGeek at your request, and Google for backup, sign-in, usage, crash and performance data and app configuration).
+We do not sell your data and we do not share it with anyone, except the services described above (BoardGameGeek at your request, and Google for backup, sign-in, usage, crash and performance data, app configuration, game details and app verification; Apple for app verification on iPhone).
 
 ## Children
 
