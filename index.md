@@ -1,6 +1,6 @@
 # Pocket Meepal Privacy Policy
 
-Last updated: 11 December 2026
+Last updated: 22 December 2026
 
 Pocket Meepal ("the app", "we") is a board game companion app for Android. This policy explains what data the app handles. The app has no ads and does not use your advertising ID. No account is needed to use it.
 
@@ -24,12 +24,25 @@ In the app, open Settings, Account, and choose to delete your account. This remo
 
 You can send plays to another phone nearby or as a file. This goes directly between devices when you start it, and includes the plays you choose with their player names, scores and notes, plus the saved score cards of those games. We do not receive it. The same goes for the setup of a custom stat you choose to share (its filters, with game names and BGG ids; never your name, BGG account, saved groups, places or other people’s names unless the stat is about them).
 
+## Watching live (optional, Android)
+
+You can show your live play to phones nearby while the game is going on. It is off until you turn it on, and the data goes directly between the phones over Google's Nearby Connections. We do not receive it.
+
+- **What watchers see**: the game, date, location and notes (with campaign, scenario, score details, expansions, teachers and AI players), the players with their names, BoardGameGeek usernames, scores and teams, the timer, the live play's dice, timers and randomizers, and the address of the game's cover image, which the watcher's phone downloads. When you save the live play, watchers get the finished play (without ratings) and can choose to import it into their own plays.
+- **What a watcher sends**: their phone's model name and, if they have set who they are in the app, their name and BoardGameGeek username, so you can add them as a player.
+- **Stored on the sharing phone**: whether sharing is on, a random id, for each phone you let in its model name and a random token so it can return without a new code, and unused invite keys. This is replaced when the live play is saved or discarded.
+- **Stored on the watching phone**: the random id and token of up to 20 phones it has watched. The live play is not stored while you watch. The finished play is kept until you import it or leave its review, so it is not lost if the app closes; once imported it is one of your plays, handled like any other (including backup and BoardGameGeek sync if you use them).
+
+These ids, tokens and keys are left out of iPhone backups and of Android backup and phone-to-phone transfer.
+
+**Invite links**: an invite is a link, also shown as a QR code, on our web address (Firebase Hosting, by Google). It holds the sharing phone's random id and a one-time key that lets one phone in without a code, so only give it to people you want watching. It holds nothing about the play. With the app installed the link opens in the app. Without it, the link opens our web page, so Google receives the link and your IP address as with any web page; on Android the page then sends you to Google Play with the random id, without the key.
+
 ## BoardGameGeek (optional)
 
 If you choose to connect BoardGameGeek (BGG):
 
 - You sign in on BGG's own login page, shown inside the app. The app never sees or stores your password.
-- After sign-in, the app keeps your BGG session cookies on your device so it can talk to BGG for you.
+- After sign-in, the app keeps your BGG session cookies on your device so it can talk to BGG for you. They are left out of iPhone backups and of Android backup and phone-to-phone transfer.
 - The app sends requests to BGG to import your collection and plays, and, when you edit, add or remove items, or log plays, to send those changes to your BGG account. It also downloads BGG's public game list for search.
 - What BGG does with that data is governed by [BGG's privacy policy](https://boardgamegeek.com/privacy). Pocket Meepal is not affiliated with or endorsed by BoardGameGeek.
 
@@ -37,7 +50,7 @@ You can sign out of BGG in the app at any time, which removes the stored session
 
 ## Game details
 
-To show a game's description, ratings, player counts and similar details, the app asks our server (running on Google Cloud) for them. The request contains the BoardGameGeek ids of those games, not your name, BoardGameGeek account or anything you entered. Our server gets the details from BoardGameGeek and keeps a temporary copy for everyone. As with any internet request, Google's servers see your IP address. You do not need an account or a BoardGameGeek sign-in for this.
+To show a game's description, ratings, player counts and similar details, the app asks our server (running on Google Cloud) for them. The request contains the BoardGameGeek ids of those games, not your name, BoardGameGeek account or anything you entered. Our server gets the details from BoardGameGeek and keeps a temporary copy for everyone. As with any internet request, Google's servers see your IP address, which our server also holds in memory for a short time to limit too many requests. You do not need an account or a BoardGameGeek sign-in for this.
 
 To keep others from misusing the server, the app uses Firebase App Check, which asks Google Play Integrity (on Android) or Apple App Attest (on iPhone) to confirm that the request comes from a genuine copy of the app. Google and Apple receive technical information about the app and device for this check.
 
@@ -58,7 +71,7 @@ On supported devices, the app can use Google's on-device model (Gemini Nano thro
 - **Internet and network state**: BGG features, game details, backup, downloads, app configuration, usage and crash reports.
 - **Notifications**: downloads, timers and live play reminders.
 - **Vibration**: timer and dice feedback.
-- **Bluetooth, nearby devices, Wi-Fi, local network, and location on older Android versions**: finding nearby phones to share plays. The app does not record or send your location.
+- **Bluetooth, nearby devices, Wi-Fi, local network, and location on older Android versions**: finding nearby phones to share plays and watch live plays. The app does not use these to record or send where you are.
 
 ## Sharing and selling
 
