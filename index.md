@@ -1,8 +1,8 @@
 # Pocket Meepal Privacy Policy
 
-Last updated: 22 December 2026
+Last updated: 26 December 2026
 
-Pocket Meepal ("the app", "we") is a board game companion app for Android. This policy explains what data the app handles. The app has no ads and does not use your advertising ID. No account is needed to use it.
+Pocket Meepal ("the app", "we") is a board game companion app for Android and iOS (iPhone and iPad). This policy explains what data the app handles. The app has no ads and does not use your advertising ID. No account is needed to use it.
 
 ## Data stored on your device
 
@@ -56,7 +56,7 @@ To keep others from misusing the server, the app uses Firebase App Check, which 
 
 ## Usage, crash and performance data
 
-The app uses Google Firebase (Analytics, Crashlytics and Performance Monitoring) to understand which features are used and to find crashes and slow screens. This sends Google technical data such as device model, Android version, app version, screens and actions used, approximate region derived from your IP address, crash stack traces, performance timings and an app installation identifier. It does not include your plays, notes or other content you enter. See [Google's Firebase privacy information](https://firebase.google.com/support/privacy).
+The app uses Google Firebase (Analytics, Crashlytics and Performance Monitoring) to understand which features are used and to find crashes and slow screens. This sends Google technical data such as device model, Android version, app version, screens and actions used (for some actions, such as adding a game, this includes the BoardGameGeek id of the game), approximate region derived from your IP address, crash stack traces, performance timings and an app installation identifier. It does not include your plays, notes or other content you enter. See [Google's Firebase privacy information](https://firebase.google.com/support/privacy).
 
 ## App configuration and monthly challenges
 
@@ -65,6 +65,14 @@ The app downloads its settings from Google Firebase Remote Config: which feature
 ## On-device AI (optional)
 
 On supported devices, the app can use Google's on-device model (Gemini Nano through ML Kit GenAI) to help fill in a play or stat from a text description. The text is processed on your device. The app downloads the model from Google once, if you choose to turn the feature on.
+
+## Voice dictation (optional, Android)
+
+You can speak a description of a play instead of typing it. This uses your device's system speech recognizer (for example Google's), which may send the audio to its provider to turn it into text. So that it gets names right, the app gives the recognizer hints that include game names, player names and group names from your data. The recognizer's provider handles this under its own privacy policy. Pocket Meepal does not receive or store the audio.
+
+## Score sheet photos (optional, Android)
+
+You can scan a paper score sheet from a photo to set up a score card. The text is read on your device; the photo is not sent to us or anyone else.
 
 ## Permissions
 
